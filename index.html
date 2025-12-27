@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для тебя</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="data:,">
+</head>
+<body>
+
+    <div id="snow-container"></div>
+
+    <div class="screen active" id="screen-intro">
+        <div class="gift-container">
+            <div class="gift">
+                <div class="gift-lid"></div>
+                <div class="gift-box"></div>
+                <div class="gift-bow"></div>
+            </div>
+        </div>
+        <button class="btn-main" id="btn-open">Открыть подарок</button>
+    </div>
+
+    <div class="screen hidden" id="screen-stat1">
+        <div class="card">
+            <h2>Мы вместе уже:</h2>
+            <div class="big-number"><p><div class="big-number" id="days-counter">0</div>ДНЕЙ</p></div>
+            
+            <div class="sub-stats">
+                <p>Это целых <span id="hours-val">0</span> часов!</br>Или <span id="minutes-val">0</span> полных минут!</br>А может, даже <span id="m-val">0</span> мастурбаций!</p>
+            </div>
+        </div>
+        <button class="nav-arrow" id="next-stat1">→</button>
+    </div>
+
+    <div class="screen hidden" id="screen-stat2">
+        <div class="card">
+            <h2>Мы отправили друг другу</h2>
+            <div class="big-number static">300 000</br>соо!</div>
+            <div class="divider"></div>
+            <p>И потратили на это примерно </p>
+            <div class="result-box">
+                <div class="big-number static"> <span id="msg-time-calc">0</span> минут</div>
+            </div>
+        </div>
+        <button class="nav-arrow" id="next-stat2">→</button>
+    </div>
+
+    <div class="screen hidden" id="screen-stat3">
+        <div class="card">
+            <h2>За этот год ты курила:</h2>
+            <div class="big-number highlight">0</div>
+            <h2>раз!</h2>
+            <h2>Я горжусь тобой ❤️</h2>
+        </div>
+        <button class="nav-arrow" id="next-stat3">→</button>
+    </div>
+
+    <div class="screen hidden" id="screen-wishes">
+        <div class="wishes-container">
+            <div class="wishes-header">
+                <h2>Пусть в этом году</h2>
+            </div>
+            <div class="wishes-body">
+                <p class="justify-text">Осуществятся наши мечты. Мы будем жить счастливо и, главное, всегда вместе. Спасибо, что ты есть у меня. Ты делаешь мой мир живым и красивым, прямо как ты!</br><i> Пусть разлуки и ссоры обходят нас за километры!</i></p>
+            </div>
+	    <div class="image-container">
+	      <img src="1.png" alt="1" border="0">
+            </div>
+        </div>
+        <button class="nav-arrow" id="next-wishes">→</button>
+    </div>
+
+    <div class="screen hidden" id="screen-finale">
+        <canvas id="fireworks"></canvas>
+        <div class="love-text">
+            <h1>Я люблю тебя!</h1>
+            <div class="heart-beat">❤️</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
